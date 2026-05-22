@@ -1,0 +1,65 @@
+2026-05-22T00:01:50+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\3a861df6-cf6f-4225-8dad-b580422917aa\circuit_794.py
+2026-05-22T00:02:25+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\efdda9f0-9584-4d05-bea7-5599f86c4485\circuit_794.py
+2026-05-22T00:02:31+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\efdda9f0-9584-4d05-bea7-5599f86c4485\circuit_794.py Ошибка: [Errno 22] Invalid argument: 'C:\\Temp\\Extracted\\form_CASE-1001\r_'
+2026-05-22T00:02:58+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\a22aaf61-5699-4a01-bd2e-0e2b87fc92b2\circuit_794.py
+2026-05-22T00:03:03+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\a22aaf61-5699-4a01-bd2e-0e2b87fc92b2\circuit_794.py Ошибка: [Errno 22] Invalid argument: 'C:\\Temp\\Extracted\\form_<built-in function id>'
+2026-05-22T00:03:40+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\b3366ab9-86b7-4f50-a19d-8e14e50534f7\circuit_794.py
+2026-05-22T00:03:45+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\b3366ab9-86b7-4f50-a19d-8e14e50534f7\circuit_794.py Ошибка: [Errno 22] Invalid argument: 'C:\\Temp\\Extracted\\form_<built-in function id>'
+2026-05-22T00:03:57+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\67f6689d-c74e-4fc5-9b0c-b1b979e7b0d5\circuit_794.py
+2026-05-22T00:04:03+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\67f6689d-c74e-4fc5-9b0c-b1b979e7b0d5\circuit_794.py Ошибка: [Errno 22] Invalid argument: 'C:\\Temp\\Extracted\\form_CASE-1001\r'
+2026-05-22T00:06:19+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\6c6c2d5a-2e24-42aa-9549-9c9242c5babf\circuit_794.py
+2026-05-22T00:06:27+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\6c6c2d5a-2e24-42aa-9549-9c9242c5babf\circuit_794.py Ошибка: [Errno 22] Invalid argument: 'C:\\Temp\\Extracted\\form_CASE-1001\r'
+2026-05-22T00:06:53+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\cae6bbba-5b55-442b-b39f-49e278034e35\circuit_794.py
+2026-05-22T00:07:14+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\989970b9-92ca-42cd-bc4d-616b9ac6c9a3\circuit_794.py
+2026-05-22T00:07:21+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\989970b9-92ca-42cd-bc4d-616b9ac6c9a3\circuit_794.py
+2026-05-22T00:09:10+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\94ae0055-44a4-4ce4-80fa-70f492def3c2\circuit_794.py
+2026-05-22T00:09:13+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\94ae0055-44a4-4ce4-80fa-70f492def3c2\circuit_794.py Ошибка: name 'data_pdf' is not defined
+2026-05-22T00:09:51+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\f7d622ea-2890-424c-a44c-7d2d31d1e76b\circuit_794.py
+2026-05-22T00:10:00+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\f7d622ea-2890-424c-a44c-7d2d31d1e76b\circuit_794.py Ошибка: name 'data_pdf' is not defined
+2026-05-22T00:10:53+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\b2442d21-f233-4724-9719-bad875403483\circuit_794.py
+2026-05-22T00:11:00+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\b2442d21-f233-4724-9719-bad875403483\circuit_794.py Ошибка: name 'data_pdf' is not defined
+2026-05-22T00:11:24+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\863dd16d-8057-4a5d-a812-20c1de379436\circuit_794.py
+2026-05-22T00:11:58+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\6e2ef7a0-8c77-4c10-9f80-5e6313a701c1\circuit_794.py
+2026-05-22T00:12:07+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\6e2ef7a0-8c77-4c10-9f80-5e6313a701c1\circuit_794.py Ошибка: name 'id2' is not defined
+2026-05-22T00:12:32+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\e0beacc2-0da0-4500-bce9-553506e3d441\circuit_794.py
+2026-05-22T00:12:53+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\e0beacc2-0da0-4500-bce9-553506e3d441\circuit_794.py
+2026-05-22T00:13:21+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\05b08732-956f-436f-a944-396aff776c0d\circuit_794.py
+2026-05-22T00:13:35+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\05b08732-956f-436f-a944-396aff776c0d\circuit_794.py
+2026-05-22T00:20:33+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\ad0020bf-9981-44c2-83d0-b72fda3184db\circuit_794.py
+2026-05-22T00:20:41+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\45780a9b-b3d5-4986-bd09-b4674971feaf\circuit_794.py
+2026-05-22T00:20:44+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\45780a9b-b3d5-4986-bd09-b4674971feaf\circuit_794.py Ошибка: [Errno 22] Invalid argument: 'C:\\Incoming\tickets_20260522_002044.txt'
+2026-05-22T00:22:18+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\5f34a8d2-6d10-443a-92aa-252a9795550e\circuit_794.py
+2026-05-22T00:22:21+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\5f34a8d2-6d10-443a-92aa-252a9795550e\circuit_794.py Ошибка: [Errno 22] Invalid argument: 'C:\\Incoming\tickets_20260522_002221.txt'
+2026-05-22T00:22:51+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\21eb0102-b2b0-43ea-8241-4e0095664e26\circuit_794.py
+2026-05-22T00:22:53+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\21eb0102-b2b0-43ea-8241-4e0095664e26\circuit_794.py Ошибка: [Errno 22] Invalid argument: 'C:Incoming\tickets_20260522_002253.txt'
+2026-05-22T00:23:07+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\68b8f31a-9715-4453-841d-cd1a10045937\circuit_794.py
+2026-05-22T00:23:10+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\68b8f31a-9715-4453-841d-cd1a10045937\circuit_794.py Ошибка: [Errno 22] Invalid argument: 'C:\\Incoming\tickets_20260522_002310.txt'
+2026-05-22T00:25:27+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\1cf7188e-c5ae-45a1-8060-2888d68d7435\circuit_794.py
+2026-05-22T00:25:30+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\1cf7188e-c5ae-45a1-8060-2888d68d7435\circuit_794.py Ошибка: [Errno 2] No such file or directory: 'C:\\Report\\tickets_20260522_002530'
+2026-05-22T00:28:56+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\51d2c173-d276-4c6a-9f22-aba5b0c5979a\circuit_794.py
+2026-05-22T00:42:48+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\4f47e868-215f-4fe9-967c-2f228be6a7e2\circuit_794.py
+2026-05-22T00:42:53+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\4f47e868-215f-4fe9-967c-2f228be6a7e2\circuit_794.py
+2026-05-22T00:44:04+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\8ef91164-701d-4336-9712-d1a91cd42939\circuit_794.py
+2026-05-22T00:44:45+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\8859cda7-512b-430e-83a0-c7e2530e7feb\circuit_794.py
+2026-05-22T00:44:50+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\8859cda7-512b-430e-83a0-c7e2530e7feb\circuit_794.py
+2026-05-22T00:47:12+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\3367195e-a3e6-4825-9229-63a3e9369c16\circuit_794.py
+2026-05-22T00:47:20+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\3367195e-a3e6-4825-9229-63a3e9369c16\circuit_794.py
+2026-05-22T00:49:54+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\a424f37a-c7d9-4aa5-ab90-4d4b4228bda4\circuit_794.py
+2026-05-22T00:50:00+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\a424f37a-c7d9-4aa5-ab90-4d4b4228bda4\circuit_794.py
+2026-05-22T00:53:27+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\8619bcae-a914-4110-b9f8-7523828171cf\circuit_794.py
+2026-05-22T00:53:34+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\8619bcae-a914-4110-b9f8-7523828171cf\circuit_794.py
+2026-05-22T00:54:31+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\5b5d7d61-c918-49b7-b6b2-0e969ef3b01c\circuit_794.py
+2026-05-22T00:54:46+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\6b085244-638f-47b1-bcef-808caed450dc\circuit_794.py
+2026-05-22T00:54:53+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\6b085244-638f-47b1-bcef-808caed450dc\circuit_794.py
+2026-05-22T00:57:55+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\1d1254dc-ea98-4a9b-904a-0a3c512d75a9\circuit_794.py
+2026-05-22T00:58:01+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\1d1254dc-ea98-4a9b-904a-0a3c512d75a9\circuit_794.py
+2026-05-22T00:58:41+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\32c055a1-88ff-4e58-b571-6fc537a4d503\circuit_794.py
+2026-05-22T00:58:47+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\32c055a1-88ff-4e58-b571-6fc537a4d503\circuit_794.py
+2026-05-22T17:10:19+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\process\Процесс 1.json
+2026-05-22T17:10:24+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\71bd6a11-f0ce-49a4-82d9-04afd1ffae89\circuit_794.py
+2026-05-22T17:10:50+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\71bd6a11-f0ce-49a4-82d9-04afd1ffae89\circuit_794.py
+2026-05-22T17:10:52+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\process\Процесс 1.json
+2026-05-22T17:11:59+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\process\Процесс 1.json
+2026-05-22T17:12:03+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\7b4a1850-aa2e-49b2-b55c-fabfba310825\circuit_794.py
+2026-05-22T17:12:10+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\resource\7b4a1850-aa2e-49b2-b55c-fabfba310825\circuit_794.py
+2026-05-22T17:12:11+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR13_Dubov_ RPA_OCR_p1_var11\process\Процесс 1.json
